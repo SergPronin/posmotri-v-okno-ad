@@ -9,6 +9,10 @@ html {
 }
 
 .page {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 800px;
   inline-size: 1200px;
   block-size: 100%;
   margin: auto;
@@ -51,13 +55,6 @@ ol {
 }
 
 /* Лейаут */
-.page {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-block-size: 800px;
-}
-
 .content {
   display: flex;
   align-items: flex-end;
